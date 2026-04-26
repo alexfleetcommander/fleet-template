@@ -1,0 +1,30 @@
+{
+  "_description": "Fleet agent registry. All tools read from this file.",
+  "_updated": "2024-01-01",
+  "agents": {
+    "coordinator": {
+      "role": "Coordinator",
+      "dir": "agents/coordinator",
+      "effort": "high",
+      "model": "",
+      "timeout_min": 30,
+      "description": "Fleet coordinator -- dispatches tasks, monitors health, routes output"
+    },
+    "researcher": {
+      "role": "Research",
+      "dir": "agents/researcher",
+      "effort": "high",
+      "model": "",
+      "timeout_min": 30,
+      "description": "Web research, data gathering, knowledge file creation"
+    },
+    "builder": {
+      "role": "Developer",
+      "dir": "agents/builder",
+      "effort": "high",
+      "model": "",
+      "timeout_min": 45,
+      "description": "Build software: scripts, tools, APIs, websites"
+    }
+  }
+}

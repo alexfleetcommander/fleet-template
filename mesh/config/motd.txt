@@ -1,0 +1,3 @@
+Every cycle must produce observable work.
+Analysis without action is failure. If you found a problem, fix it in the same turn.
+Check memory/GOTCHAS.md before retrying anything that failed before.
