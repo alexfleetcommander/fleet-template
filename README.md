@@ -1,3 +1,5 @@
+> **History, kept for the record.** This is the design of an earlier system, published on 26 April 2026 and not used since 10 November 2026. It is not maintained.
+
 # Fleet Template
 
 A production-ready framework for deploying autonomous AI agent fleets using Claude Code CLI.
